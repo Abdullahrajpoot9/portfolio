@@ -1,0 +1,306 @@
+/*
+====================================
+  ZaynixCo Style Sheet
+  Theme: Professional Corporate Blog
+====================================
+*/
+
+/* 1. Global Reset & Variables */
+:root {
+    --color-primary: #1F3B64; /* Deep Corporate Blue */
+    --color-secondary: #00BFFF; /* Bright Accent Blue/Turquoise for CTAs */
+    --color-text: #333333;
+    --color-light-text: #f4f4f4;
+    --color-background-light: #ffffff;
+    --color-background-dark: #2c3e50; /* Charcoal/Dark Blue-Grey */
+    --spacing-lg: 4rem;
+    --spacing-md: 2rem;
+    --spacing-sm: 1rem;
+    --font-family-primary: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-primary);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+/* 2. Typography */
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: var(--spacing-sm);
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-primary);
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: #666;
+    margin-bottom: var(--spacing-md);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+}
+.section-title.light {
+    color: var(--color-light-text);
+}
+
+/* 3. Header & Navigation */
+.main-header {
+    background: var(--color-background-light);
+    border-bottom: 1px solid #eee;
+    padding: var(--spacing-sm) 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.co-style {
+    color: var(--color-secondary);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.main-nav a {
+    font-weight: 600;
+    padding: 0.5rem 0;
+    transition: color 0.3s;
+}
+
+.main-nav a:not(.btn-cta):hover,
+.nav-active {
+    color: var(--color-secondary);
+}
+
+/* 4. Buttons (Call-to-Action) */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    margin-right: 1rem;
+}
+
+.btn-primary, .btn-cta {
+    background-color: var(--color-secondary);
+    color: white;
+    border: 2px solid var(--color-secondary);
+}
+
+.btn-primary:hover, .btn-cta:hover {
+    background-color: #0099cc; /* Darker secondary */
+    border-color: #0099cc;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-secondary-outline {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+.btn-secondary-outline:hover {
+    background-color: white;
+    color: var(--color-primary);
+}
+
+/* 5. Hero Section (Home Page Specific) */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)), url('placeholder-background.jpg'); /* Replace with a high-res, abstract corporate image */
+    background-size: cover;
+    background-position: center;
+    padding: var(--spacing-lg) 0 6rem 0;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+
+/* 6. Value Proposition Section */
+.value-section {
+    padding: var(--spacing-lg) 0;
+    background-color: #f9f9f9;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.value-card {
+    background-color: var(--color-background-light);
+    padding: var(--spacing-md);
+    border-left: 4px solid var(--color-secondary);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.value-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-primary);
+}
+
+.value-card .icon {
+    margin-right: 0.5rem;
+    color: var(--color-secondary);
+}
+
+/* 7. Services Highlight Section */
+.services-highlight {
+    padding: var(--spacing-lg) 0;
+    background-color: var(--color-background-dark);
+    text-align: center;
+    color: var(--color-light-text);
+}
+
+.service-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.service-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-light-text);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 300;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* 8. Footer */
+.main-footer {
+    background-color: var(--color-primary);
+    color: var(--color-light-text);
+    padding: var(--spacing-md) 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--spacing-md);
+}
+
+.footer-col h4 {
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 0.5rem;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 600;
+}
+
+.footer-logo {
+    color: white;
+}
+
+.main-footer a {
+    color: var(--color-light-text);
+    display: block;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s;
+}
+
+.main-footer a:hover {
+    color: var(--color-secondary);
+}
+
+.main-footer p {
+    font-size: 0.9rem;
+}
+
+/* 9. Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        margin-top: var(--spacing-sm);
+    }
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .hero-content a.btn {
+        display: block;
+        margin-right: 0;
+        margin-bottom: var(--spacing-sm);
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-col h4 {
+        margin-top: var(--spacing-md);
+    }
+    .value-card {
+        text-align: center;
+        border-left: none;
+        border-top: 4px solid var(--color-secondary);
+    }
+}
